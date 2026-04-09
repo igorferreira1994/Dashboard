@@ -1,0 +1,365 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Igor\\source\\repos\\Dashboard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF4CF906-BC98-4366-B26F-3806826225FD}|Dashboard.Test\\Dashboard.Test.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard.test\\reportscontrollertests - copy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF4CF906-BC98-4366-B26F-3806826225FD}|Dashboard.Test\\Dashboard.Test.csproj|solutionrelative:dashboard.test\\reportscontrollertests - copy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E36F0B1-F9DE-4801-ABEB-47C475A925B2}|Dashboard.Application\\Dashboard.Application.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard.application\\taskresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E36F0B1-F9DE-4801-ABEB-47C475A925B2}|Dashboard.Application\\Dashboard.Application.csproj|solutionrelative:dashboard.application\\taskresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF4CF906-BC98-4366-B26F-3806826225FD}|Dashboard.Test\\Dashboard.Test.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard.test\\reportscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF4CF906-BC98-4366-B26F-3806826225FD}|Dashboard.Test\\Dashboard.Test.csproj|solutionrelative:dashboard.test\\reportscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E36F0B1-F9DE-4801-ABEB-47C475A925B2}|Dashboard.Application\\Dashboard.Application.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard.application\\interface\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E36F0B1-F9DE-4801-ABEB-47C475A925B2}|Dashboard.Application\\Dashboard.Application.csproj|solutionrelative:dashboard.application\\interface\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B130E29D-4EE7-4573-957C-B08F52ADC73C}|Dashboard\\Dashboard.Api.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B130E29D-4EE7-4573-957C-B08F52ADC73C}|Dashboard\\Dashboard.Api.csproj|solutionrelative:dashboard\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B130E29D-4EE7-4573-957C-B08F52ADC73C}|Dashboard\\Dashboard.Api.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B130E29D-4EE7-4573-957C-B08F52ADC73C}|Dashboard\\Dashboard.Api.csproj|solutionrelative:dashboard\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69F38F2-A669-4DC6-BFCC-A915CD474A0C}|Dashboard.Domain\\Dashboard.Domain.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard.domain\\todotask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69F38F2-A669-4DC6-BFCC-A915CD474A0C}|Dashboard.Domain\\Dashboard.Domain.csproj|solutionrelative:dashboard.domain\\todotask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B130E29D-4EE7-4573-957C-B08F52ADC73C}|Dashboard\\Dashboard.Api.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B130E29D-4EE7-4573-957C-B08F52ADC73C}|Dashboard\\Dashboard.Api.csproj|solutionrelative:dashboard\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D056D35E-E40D-477C-BE61-8294C15A84C9}|Dashboard.Infrastructure\\Dashboard.Infrastructure.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard.infrastructure\\migrations\\20260409205824_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D056D35E-E40D-477C-BE61-8294C15A84C9}|Dashboard.Infrastructure\\Dashboard.Infrastructure.csproj|solutionrelative:dashboard.infrastructure\\migrations\\20260409205824_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B130E29D-4EE7-4573-957C-B08F52ADC73C}|Dashboard\\Dashboard.Api.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B130E29D-4EE7-4573-957C-B08F52ADC73C}|Dashboard\\Dashboard.Api.csproj|solutionrelative:dashboard\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D056D35E-E40D-477C-BE61-8294C15A84C9}|Dashboard.Infrastructure\\Dashboard.Infrastructure.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard.infrastructure\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D056D35E-E40D-477C-BE61-8294C15A84C9}|Dashboard.Infrastructure\\Dashboard.Infrastructure.csproj|solutionrelative:dashboard.infrastructure\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B130E29D-4EE7-4573-957C-B08F52ADC73C}|Dashboard\\Dashboard.Api.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B130E29D-4EE7-4573-957C-B08F52ADC73C}|Dashboard\\Dashboard.Api.csproj|solutionrelative:dashboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B130E29D-4EE7-4573-957C-B08F52ADC73C}|Dashboard\\Dashboard.Api.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B130E29D-4EE7-4573-957C-B08F52ADC73C}|Dashboard\\Dashboard.Api.csproj|solutionrelative:dashboard\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E36F0B1-F9DE-4801-ABEB-47C475A925B2}|Dashboard.Application\\Dashboard.Application.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard.application\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E36F0B1-F9DE-4801-ABEB-47C475A925B2}|Dashboard.Application\\Dashboard.Application.csproj|solutionrelative:dashboard.application\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69F38F2-A669-4DC6-BFCC-A915CD474A0C}|Dashboard.Domain\\Dashboard.Domain.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard.domain\\interface\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69F38F2-A669-4DC6-BFCC-A915CD474A0C}|Dashboard.Domain\\Dashboard.Domain.csproj|solutionrelative:dashboard.domain\\interface\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D056D35E-E40D-477C-BE61-8294C15A84C9}|Dashboard.Infrastructure\\Dashboard.Infrastructure.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D056D35E-E40D-477C-BE61-8294C15A84C9}|Dashboard.Infrastructure\\Dashboard.Infrastructure.csproj|solutionrelative:dashboard.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E36F0B1-F9DE-4801-ABEB-47C475A925B2}|Dashboard.Application\\Dashboard.Application.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard.application\\taskrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E36F0B1-F9DE-4801-ABEB-47C475A925B2}|Dashboard.Application\\Dashboard.Application.csproj|solutionrelative:dashboard.application\\taskrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69F38F2-A669-4DC6-BFCC-A915CD474A0C}|Dashboard.Domain\\Dashboard.Domain.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard.domain\\taskstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69F38F2-A669-4DC6-BFCC-A915CD474A0C}|Dashboard.Domain\\Dashboard.Domain.csproj|solutionrelative:dashboard.domain\\taskstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69F38F2-A669-4DC6-BFCC-A915CD474A0C}|Dashboard.Domain\\Dashboard.Domain.csproj|c:\\users\\igor\\source\\repos\\dashboard\\dashboard.domain\\priority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69F38F2-A669-4DC6-BFCC-A915CD474A0C}|Dashboard.Domain\\Dashboard.Domain.csproj|solutionrelative:dashboard.domain\\priority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 321,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReportsControllerTests - Copy.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Test\\ReportsControllerTests - Copy.cs",
+              "RelativeDocumentMoniker": "Dashboard.Test\\ReportsControllerTests - Copy.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Test\\ReportsControllerTests - Copy.cs*",
+              "RelativeToolTip": "Dashboard.Test\\ReportsControllerTests - Copy.cs*",
+              "ViewState": "AgIAACoAAAAAAAAAAAAmwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T22:39:39.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportsControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Test\\ReportsControllerTests.cs",
+              "RelativeDocumentMoniker": "Dashboard.Test\\ReportsControllerTests.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Test\\ReportsControllerTests.cs",
+              "RelativeToolTip": "Dashboard.Test\\ReportsControllerTests.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAuwFEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T22:18:49.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TodoTask.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Domain\\TodoTask.cs",
+              "RelativeDocumentMoniker": "Dashboard.Domain\\TodoTask.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Domain\\TodoTask.cs",
+              "RelativeToolTip": "Dashboard.Domain\\TodoTask.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswCMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T19:27:15.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "Dashboard\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "Dashboard\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA5wB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T20:00:41.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Application\\TaskResponse.cs",
+              "RelativeDocumentMoniker": "Dashboard.Application\\TaskResponse.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Application\\TaskResponse.cs",
+              "RelativeToolTip": "Dashboard.Application\\TaskResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T19:31:59.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Dashboard\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Dashboard\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowBYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T19:48:41.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Application\\Interface\\ITaskService.cs",
+              "RelativeDocumentMoniker": "Dashboard.Application\\Interface\\ITaskService.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Application\\Interface\\ITaskService.cs",
+              "RelativeToolTip": "Dashboard.Application\\Interface\\ITaskService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAjwA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T19:32:33.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Dashboard\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Dashboard\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-09T20:52:46.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard\\appsettings.json",
+              "RelativeDocumentMoniker": "Dashboard\\appsettings.json",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard\\appsettings.json",
+              "RelativeToolTip": "Dashboard\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-09T20:23:51.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260409205824_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Infrastructure\\Migrations\\20260409205824_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Dashboard.Infrastructure\\Migrations\\20260409205824_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Infrastructure\\Migrations\\20260409205824_InitialCreate.cs",
+              "RelativeToolTip": "Dashboard.Infrastructure\\Migrations\\20260409205824_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T20:58:24.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard\\Program.cs",
+              "RelativeDocumentMoniker": "Dashboard\\Program.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard\\Program.cs",
+              "RelativeToolTip": "Dashboard\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T19:53:52.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Infrastructure\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "Dashboard.Infrastructure\\TaskRepository.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Infrastructure\\TaskRepository.cs",
+              "RelativeToolTip": "Dashboard.Infrastructure\\TaskRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T19:36:20.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Dashboard\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard\\appsettings.Development.json",
+              "RelativeToolTip": "Dashboard\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-09T20:23:54.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Application\\TaskService.cs",
+              "RelativeDocumentMoniker": "Dashboard.Application\\TaskService.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Application\\TaskService.cs",
+              "RelativeToolTip": "Dashboard.Application\\TaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T19:33:15.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Infrastructure\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Dashboard.Infrastructure\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Infrastructure\\AppDbContext.cs",
+              "RelativeToolTip": "Dashboard.Infrastructure\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T19:34:18.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Domain\\Interface\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "Dashboard.Domain\\Interface\\ITaskRepository.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Domain\\Interface\\ITaskRepository.cs",
+              "RelativeToolTip": "Dashboard.Domain\\Interface\\ITaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T19:29:12.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TaskRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Application\\TaskRequest.cs",
+              "RelativeDocumentMoniker": "Dashboard.Application\\TaskRequest.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Application\\TaskRequest.cs",
+              "RelativeToolTip": "Dashboard.Application\\TaskRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T19:30:38.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Priority.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Domain\\Priority.cs",
+              "RelativeDocumentMoniker": "Dashboard.Domain\\Priority.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Domain\\Priority.cs",
+              "RelativeToolTip": "Dashboard.Domain\\Priority.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T19:28:49.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TaskStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Domain\\TaskStatus.cs",
+              "RelativeDocumentMoniker": "Dashboard.Domain\\TaskStatus.cs",
+              "ToolTip": "C:\\Users\\Igor\\source\\repos\\Dashboard\\Dashboard.Domain\\TaskStatus.cs",
+              "RelativeToolTip": "Dashboard.Domain\\TaskStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T19:28:20.114Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 204,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

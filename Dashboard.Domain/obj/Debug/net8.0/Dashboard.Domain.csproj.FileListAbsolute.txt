@@ -1,0 +1,11 @@
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Domain\bin\Debug\net8.0\Dashboard.Domain.deps.json
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Domain\bin\Debug\net8.0\Dashboard.Domain.dll
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Domain\bin\Debug\net8.0\Dashboard.Domain.pdb
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Domain\obj\Debug\net8.0\Dashboard.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Domain\obj\Debug\net8.0\Dashboard.Domain.AssemblyInfoInputs.cache
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Domain\obj\Debug\net8.0\Dashboard.Domain.AssemblyInfo.cs
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Domain\obj\Debug\net8.0\Dashboard.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Domain\obj\Debug\net8.0\Dashboard.Domain.dll
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Domain\obj\Debug\net8.0\refint\Dashboard.Domain.dll
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Domain\obj\Debug\net8.0\Dashboard.Domain.pdb
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Domain\obj\Debug\net8.0\ref\Dashboard.Domain.dll

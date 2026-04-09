@@ -1,0 +1,15 @@
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\bin\Debug\net8.0\Dashboard.Application.deps.json
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\bin\Debug\net8.0\Dashboard.Application.dll
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\bin\Debug\net8.0\Dashboard.Application.pdb
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\bin\Debug\net8.0\Dashboard.Domain.dll
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\bin\Debug\net8.0\Dashboard.Domain.pdb
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\obj\Debug\net8.0\Dashboard.Application.csproj.AssemblyReference.cache
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\obj\Debug\net8.0\Dashboard.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\obj\Debug\net8.0\Dashboard.Application.AssemblyInfoInputs.cache
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\obj\Debug\net8.0\Dashboard.Application.AssemblyInfo.cs
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\obj\Debug\net8.0\Dashboard.Application.csproj.CoreCompileInputs.cache
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\obj\Debug\net8.0\Dashboar.CA71C2B6.Up2Date
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\obj\Debug\net8.0\Dashboard.Application.dll
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\obj\Debug\net8.0\refint\Dashboard.Application.dll
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\obj\Debug\net8.0\Dashboard.Application.pdb
+C:\Users\Igor\source\repos\Dashboard\Dashboard.Application\obj\Debug\net8.0\ref\Dashboard.Application.dll
