@@ -1,0 +1,21 @@
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+WORKDIR /src
+
+COPY ["Dashboard.Api/Dashboard.Api.csproj", "Dashboard.Api/"]
+COPY ["Dashboard.Application/Dashboard.Application.csproj", "Dashboard.Application/"]
+COPY ["Dashboard.Domain/Dashboard.Domain.csproj", "Dashboard.Domain/"]
+COPY ["Dashboard.Infrastructure/Dashboard.Infrastructure.csproj", "Dashboard.Infrastructure/"]
+
+RUN dotnet restore "Dashboard.Api/Dashboard.Api.csproj"
+
+COPY . .
+WORKDIR "/src/Dashboard.Api"
+RUN dotnet build "Dashboard.Api.csproj" -c Release -o /app/build
+
+FROM build AS publish
+RUN dotnet publish "Dashboard.Api.csproj" -c Release -o /app/publish
+
+FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
+WORKDIR /app
+COPY --from=publish /app/publish .
+ENTRYPOINT ["dotnet", "Dashboard.Api.dll"]

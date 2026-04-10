@@ -1,0 +1,21 @@
+version: '3.4'
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: dashboard_db
+    environment:
+      - ACCEPT_EULA=Y      
+      - "1433:1433"
+
+  api:
+    image: dashboard_api
+    build:
+      context: .
+      dockerfile: Dashboard.Api/Dockerfile
+    depends_on:
+      - sqlserver
+    ports:
+      - "5000:8080"
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver;Database=TaskDb;TrustServerCertificate=True;
